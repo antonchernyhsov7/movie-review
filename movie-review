@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Movie Review</title>
+ </head>
+
+<body>
+<main>
+    <h1>Project Hail Mary</h1>
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/63/42/39634275-eb45-8d83-c965-5ed588559c17/3840x2160_ProjectHailMary.jpg/1200x675.jpg$0"   alt="Project Hail Mary movie poster">
+    <p>   Project Hail Mary is a science-fiction film based on Andy Weir's novel.
+  The movie combines space exploration, science, humor, and friendship in a
+  compelling story. Ryan Gosling plays Ryland Grace, a teacher-turned-astronaut
+  on a mission to save Earth. </p>
+  <p> <strong> Movie Rating:</strong> 
+  <span aria-hidden="true">⭐⭐⭐⭐⭐⭐⭐⭐⭐☆</span>
+  (9.2/10)</p>
+  <h2> Cast Members</h2>
+  <ul>
+    <li> <strong> Ryan Gosling</strong> as Ryland Grace</li>
+    <li><strong> Sandra Hüller</strong> as Eva Stratt</li>
+    <li><strong> James Ortiz</strong> as Rocky</li>
+    <li><strong> Milana Vayntrub</strong> as Olesya Ilyukhina</li>
+    </ul>
+    </main>
+</body>
+
+</html>
